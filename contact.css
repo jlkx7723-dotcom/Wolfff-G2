@@ -1,0 +1,155 @@
+/* Reset */
+body {
+     margin: 0;
+     font-family: 'Archivo Black', sans-serif;
+}
+
+/* ===== NAVBAR (唯一版本) ===== */
+
+header {
+    background: #cfcfcf;
+    padding: 20px 0;
+}
+
+/* ⭐ 核心就在这里 */
+.nav-container {
+    width: 900px;              /* 控制整体宽度 */
+    margin: 0 auto;            /* 整体居中 */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;   /* ⭐ 关键：整体居中 */
+    gap: 40px;                 /* logo 和 menu 距离 */
+}
+
+
+/* logo */
+.logo img {
+    width: 60px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* menu 胶囊 */
+.nav-links {
+    display: flex;
+    gap: 25px;
+
+    background: white;
+    padding: 14px 44px;
+    border-radius: 1250px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* menu item */
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 756;
+    font-size: 14px;
+
+    padding: 8px 18px;
+    border-radius: 999px;
+
+    transition: all 0.3s ease;
+}
+
+/* hover */
+.nav-links a:hover {
+    background: #d8c3a5;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* active */
+.nav-links .active {
+    background: #d8c3a5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.contact-hero {
+    position: relative;
+    height: 670px;
+
+    /* ⭐ 你的设计稿那张图（包含键盘 + icon） */
+    background: url("jason-img/contact.avif") center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-hero .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55); /* ⭐ 关键 */
+}
+.contact-hero h1 {
+    position: relative;
+    color: white;
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.contact-info {
+    background: #cfcfcf;
+    padding: 60px;
+
+    display: flex;
+    justify-content: center;   /* ⭐ 中间 */
+    gap: 81px;                 /* ⭐ 左右距离 */
+}
+
+.info-left {
+    width: 400px;
+}
+
+.info-right {
+    display: flex;
+    align-items: center;
+}
+.info-right iframe {
+    width: 320px;
+    height: 220px;
+    border-radius: 10px;
+}
+.item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.get-in-touch {
+    position: relative;
+    height: 260px;
+
+    background: url("jason-img/office.png") center/cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* 文字 */
+.get-in-touch h2 {
+    position: relative;
+    color: white;
+    font-size: 42px;
+}
+
+.get-in-touch p {
+    position: relative;
+    color: white;
+    text-align: center;
+}
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ccc;
+}

@@ -1,0 +1,176 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Archivo Black', sans-serif;
+}
+
+
+/* ===== NAVBAR (唯一版本) ===== */
+
+header {
+    background: #cfcfcf;
+    padding: 20px 0;
+}
+
+/* ⭐ 核心就在这里 */
+.nav-container {
+    width: 900px;              /* 控制整体宽度 */
+    margin: 0 auto;            /* 整体居中 */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;   /* ⭐ 关键：整体居中 */
+    gap: 40px;                 /* logo 和 menu 距离 */
+}
+
+
+/* logo */
+.logo img {
+    width: 60px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* menu 胶囊 */
+.nav-links {
+    display: flex;
+    gap: 25px;
+
+    background: white;
+    padding: 14px 35px;
+    border-radius: 999px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* menu item */
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: 14px;
+
+    padding: 8px 18px;
+    border-radius: 999px;
+
+    transition: all 0.3s ease;
+}
+
+/* hover */
+.nav-links a:hover {
+    background: #d8c3a5;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* active */
+.nav-links .active {
+    background: #d8c3a5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== PORTFOLIO SECTION ===== */
+.portfolio-section {
+    padding: 80px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.content {
+    width: 90%;
+    max-width: 1100px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+/* 反方向 */
+.reverse .content {
+    flex-direction: row-reverse;
+}
+
+/* 图片 */
+.image img {
+    width: 500px;
+    border-radius: 10px;
+}
+
+/* 文字 */
+.text h2 {
+    color: #c9a97c;
+    margin-bottom: 15px;
+}
+.discover-btn {
+    display: inline-block;
+    background: #c2a47c;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+.discover-btn:hover {
+    transform: translateY(-3px) scale(1.05); /* 上浮+放大 */
+    background: #d4b38c;                     /* 更亮 */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* 阴影 */
+}
+
+.text p {
+    margin-bottom: 20px;
+}
+
+/* 按钮 */
+.text button {
+    background: #c9a97c;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: 14px;
+
+    padding: 8px 18px;
+    border-radius: 999px;
+
+    transition: all 0.3s ease; /* ⭐ 动画 */
+}
+
+/* ⭐ hover 效果 */
+.nav-links a:hover {
+    background: #d8c3a5;
+    transform: translateY(-3px); /* ⭐ 浮起来 */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* ⭐ 当前页面 */
+.nav-links .active {
+    background: #d8c3a5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #eee;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+footer .copyright {
+    margin-top: 15px;
+    font-size: 12px;
+}
+

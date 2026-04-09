@@ -1,0 +1,324 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Archivo Black', sans-serif;
+}
+
+
+/* ===== NAVBAR (唯一版本) ===== */
+
+header {
+    background: #cfcfcf;
+    padding: 20px 0;
+}
+
+/* ⭐ 核心就在这里 */
+.nav-container {
+    width: 900px;              /* 控制整体宽度 */
+    margin: 0 auto;            /* 整体居中 */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;   /* ⭐ 关键：整体居中 */
+    gap: 40px;                 /* logo 和 menu 距离 */
+}
+
+
+/* logo */
+.logo img {
+    width: 60px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* menu 胶囊 */
+.nav-links {
+    display: flex;
+    gap: 25px;
+
+    background: white;
+    padding: 14px 35px;
+    border-radius: 999px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* menu item */
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: 14px;
+
+    padding: 8px 18px;
+    border-radius: 999px;
+
+    transition: all 0.3s ease;
+}
+
+/* hover */
+.nav-links a:hover {
+    background: #d8c3a5;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* active */
+.nav-links .active {
+    background: #d8c3a5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+/* Hero */
+.hero {
+    background: url("jason-img/photobooth.webp") center/cover no-repeat;
+    height: 500px;
+
+}
+
+.hero .overlay {
+    background: rgba(255,255,255,0.6);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.hero p {
+    margin: 10px 0 20px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: #d8c3a5;
+    border-radius: 15px;
+    font-weight: bold;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+
+/* Services */
+.services {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.services h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.card {
+    width: 260px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* ⭐ 关键：让字和图居中对齐 */
+}
+
+.card img {
+    width: 100%;
+    border: 5px solid #d8c3a5;
+}
+
+.card h3 {
+    margin-top: 10px;
+}
+
+
+/* Why Section */
+.why {
+    background: url("../jason-img/studio.jpg") center/cover no-repeat;
+    height: 350px;
+    position: relative;
+}
+
+.why .overlay {
+    background: rgba(0,0,0,0.5);
+    height: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #eee;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+footer .copyright {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.menu {
+    background: white;
+    padding: 10px 30px;
+    border-radius: 50px;
+    display: flex;
+    gap: 30px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+}
+
+
+
+.menu {
+    background: white
+        ;
+    padding: 10px 30px;
+    border-radius: 50px;
+    display: flex;
+    gap: 30px;
+    align-items: center;   
+}
+
+
+/* 每个字 */
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+
+    display: flex;         
+    align-items: center;   
+    height: 35px;          
+}
+.menu a:hover {
+    background: #ddd;      
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+.menu .active {
+    background: #d8c3a5;
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+
+/* hover 时 active 维持颜色 */
+.menu .active:hover {
+    background: #d8c3a5;
+}
+
+.menu a {
+    transition: 0.3s;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #d8c3a5;
+    border-radius: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.card img {
+    width: 250px;       /* 统一宽度 */
+    height: 250px;      /* 统一高度 */
+    object-fit: cover;  /* ⭐ 关键：不变形裁切 */
+    border: 5px solid #d8c3a5;
+}
+card img {
+    transition: 0.3s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+/* Why Section 背景 */
+.why {
+    background: url("jason-img/studio.jpg") center/cover no-repeat;
+    height: 300px;
+    position: relative;
+}
+
+/* 遮罩 */
+.why .overlay {
+    background: rgba(0,0,0,0.6);
+    height: 100%;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   
+    align-items: center;       
+
+    text-align: center;
+}
+
+/* 标题 */
+.why h2 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* 三个卡片 */
+.why-box {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;   
+}
+
+/* 每个小卡 */
+.why-card {
+    width: 250px;
+    text-align: center;
+}
+
+/* icon */
+.why-card img {
+    width: 40px;
+    margin-bottom: 10px;
+}
+
+/* 文字 */
+.why-card h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.why-card p {
+    font-size: 12px;
+    line-height: 1.4;
+}
+.why-card img {
+    transition: 0.3s;
+}
+
+.why-card:hover img {
+    transform: translateY(-5px);
+}

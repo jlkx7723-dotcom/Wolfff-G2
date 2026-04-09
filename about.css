@@ -1,0 +1,187 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Archivo Black', sans-serif;
+}
+
+/* ===== NAVBAR (唯一版本) ===== */
+
+header {
+    background: #cfcfcf;
+    padding: 20px 0;
+}
+
+.nav-container {
+    width: 900px;              /* 控制整体宽度 */
+    margin: 0 auto;            /* 整体居中 */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;   /* ⭐ 关键：整体居中 */
+    gap: 40px;                 /* logo 和 menu 距离 */
+}
+
+nav {
+    background: #e9e9e9;
+    padding: 15px 30px;
+    border-radius: 40px;
+
+    display: flex;
+    gap: 40px;
+}
+
+/* logo */
+.logo img {
+    width: 60px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* menu 胶囊 */
+.nav-links {
+    display: flex;
+    gap: 25px;
+
+    background: white;
+    padding: 14px 35px;
+    border-radius: 999px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* menu item */
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: 14px;
+
+    padding: 8px 18px;
+    border-radius: 999px;
+
+    transition: all 0.3s ease;
+}
+
+/* hover */
+.nav-links a:hover {
+    background: #d8c3a5;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* active */
+.nav-links .active {
+    background: #d8c3a5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+/* ===== HERO ===== */
+.hero {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.hero img {
+    width: 700px;
+}
+
+/* ===== ABOUT ===== */
+.about {
+    text-align: center;
+    padding: 60px 20px;
+
+    /* ⭐ 渐变在这里 */
+    background: linear-gradient(to bottom, #cdb892, #eeeeee);
+}
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.intro {
+    width: 600px;
+    margin: 0 auto 30px;
+    font-size: 13px;
+}
+
+.about h3 {
+    margin-top: 10px;
+}
+
+.line {
+    width: 200px;
+    height: 2px;
+    background: black;
+    margin: 10px auto 20px;
+}
+
+.vision-text {
+    width: 500px;
+    margin: auto;
+    font-size: 13px;
+}
+
+/* ===== TEAM ===== */
+.team {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.team-box {
+    background: #e6d3b3;
+    width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-around;
+}
+
+.member img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.member p {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.member span {
+    font-size: 10px;
+}
+
+/* ===== QUOTE ===== */
+.quote {
+    text-align: center;
+    padding: 20px;
+}
+
+.quote ul {
+    text-align: left;
+    width: 500px;
+    margin: auto;
+    font-size: 12px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #cfcfcf;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    font-size: 12px;
+}
+
+copyright {
+    font-size: 10px;
+}

@@ -1,0 +1,180 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Archivo Black', sans-serif;
+}
+
+
+/* ===== NAVBAR (唯一版本) ===== */
+
+header {
+    background: #cfcfcf;
+    padding: 20px 0;
+}
+
+/* ⭐ 核心就在这里 */
+.nav-container {
+    width: 900px;              /* 控制整体宽度 */
+    margin: 0 auto;            /* 整体居中 */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;   /* ⭐ 关键：整体居中 */
+    gap: 40px;                 /* logo 和 menu 距离 */
+}
+
+
+/* logo */
+.logo img {
+    width: 60px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* menu 胶囊 */
+.nav-links {
+    display: flex;
+    gap: 25px;
+
+    background: white;
+    padding: 14px 35px;
+    border-radius: 999px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* menu item */
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: 14px;
+
+    padding: 8px 18px;
+    border-radius: 999px;
+
+    transition: all 0.3s ease;
+}
+
+/* hover */
+.nav-links a:hover {
+    background: #d8c3a5;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* active */
+.nav-links .active {
+    background: #d8c3a5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+/* OVERVIEW */
+.overview {
+    display: flex;
+    background: #d8c3a5;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.overview img {
+    width: 150px;
+    margin-right: 20px;
+}
+
+.overview-text h1 {
+    margin: 0;
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+}
+
+.card {
+    flex: 1;
+    background: #d8c3a5;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* COLORS */
+.colors {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.box {
+    width: 60px;
+    height: 60px;
+}
+
+/* IMAGES */
+.images {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+}
+
+/* 左边 */
+.left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.left video {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* 右边 */
+.right {
+    flex: 1;
+}
+
+.right img {
+    width: 100%;
+    height: 76%;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #eee;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+footer .copyright {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.details {
+      background: #a7a7a7;
+    margin: 56px auto;
+    padding: 31px;
+    border-radius: 24px;
+    text-align: center;
+
+    width: 80%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
